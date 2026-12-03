@@ -1,0 +1,11 @@
+a='anatomy'
+counts={}
+for i in a:
+    counts[i]=a.count(i)
+print(counts)
+
+a='anatomy'
+counts=[]
+for i in a:
+    counts.append(a.count(i))
+print(counts)
