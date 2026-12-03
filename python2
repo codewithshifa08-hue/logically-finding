@@ -1,0 +1,6 @@
+str1='heart'
+str2='earth'
+if len(str1)==len(str2) and sorted(str1)==sorted(str2):
+    print("is anagram")
+else:
+    print("not anagram")
